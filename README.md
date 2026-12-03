@@ -57,8 +57,8 @@ To control the status of the given lamp by using two-way switches.
 |:---:|:---:|:---:|:---:|
 | 1 |on |on | on|
 | 2 |on |off | off|
-| 3 | off|on |on |
-| 4 | off| off|off |
+| 3 | off|on |off |
+| 4 | off| off|on |
 
 ## B. CROSS CONNECTION
 
