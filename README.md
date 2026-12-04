@@ -46,8 +46,7 @@ To control the status of the given lamp by using two-way switches.
 ## A. DIRECT CONNECTION
 
 ### Circuit diagram
-<img width="841" height="665" alt="Screenshot 2026-12-03 215814" src="https://github.com/user-attachments/assets/a12d27ea-ae94-44a2-99d8-a71fa2510f33" />
-
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/0ee381f1-6028-43fd-85b2-ab6ddad44704" />
 
 ### Tabulation 1: Truth table – direct connection
 
@@ -64,7 +63,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="803" height="686" alt="Screenshot 2026-12-03 215832" src="https://github.com/user-attachments/assets/8977431a-837f-4447-b386-2c9abed25117" />
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/2fe85fe9-6a2f-4544-8f6d-f275d5fbf81a" />
 
 ### Tabulation 2: Truth table – cross connection
 
